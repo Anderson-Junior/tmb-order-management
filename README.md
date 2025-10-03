@@ -39,7 +39,7 @@ O fluxo do sistema é: quando um pedido é cadastrado, ele é salvo no banco loc
 
 ---
 
-## Estrutura do Projeto (Clean Architecture)
+## Estrutura do Projeto API (Clean Architecture)
 
 | Projeto                           | Descrição                                                       |
 |-----------------------------------|-----------------------------------------------------------------|
@@ -48,7 +48,6 @@ O fluxo do sistema é: quando um pedido é cadastrado, ele é salvo no banco loc
 | OrderManagementAPI.Domain         | Entidades de domínio, regras de negócio e modelagem.            |
 | OrderManagementAPI.Infrastructure | Persistência, repositórios, serviços externos e infraestrutura. |
 | OrderManagementAPI.Worker         | Serviço Worker .NET que processa mensagens da fila.             |
-| OrderManagementAPI.React          | Front-end React para cadastro e visualização de pedidos.        |
 
 ---
 
