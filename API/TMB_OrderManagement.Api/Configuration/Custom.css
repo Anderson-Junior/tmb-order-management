@@ -1,0 +1,63 @@
+﻿:root {
+    --bgMain: #f5f5f5; /* cor de fundo principal */
+    --fcBase: #333333; /* cor base da fonte */
+    --bgMenuActive: #0078d7; /* cor de fundo item de menu ativo */
+    --bcMenuActive: #005a9e; /* cor da borda do item ativo */
+    --primaryColor: #0078d7; /* cor primária */
+    --secondaryColor: #005a9e; /* cor secundária */
+    --bgButton: #0078d7; /* cor de fundo do botão */
+    --btnHover: #005a9e; /* cor do botão ao passar mouse */
+    --logoImageUrl: url('https://yourdomain.com/logo.png'); /* URL do logo */
+    --bgAside: var(--primaryColor); /* fundo da seção lateral */
+    --bgTable: #ffffff; /* fundo da tabela */
+    --bgTableSecondary: #f0f0f0; /* fundo alternado na tabela */
+    --fcTableHeader: #0078d7; /* cor do texto do cabeçalho da tabela */
+}
+
+/* Customizando o botão principal */
+.btn-primary {
+    background-color: var(--bgButton);
+    border-color: var(--bgButton);
+    color: white;
+}
+
+    .btn-primary:hover {
+        background-color: var(--btnHover);
+        border-color: var(--btnHover);
+    }
+
+/* Cabeçalho do dashboard */
+.header {
+    background-color: var(--primaryColor);
+    color: white;
+    font-weight: 600;
+}
+
+/* Fundo da página */
+body {
+    background-color: var(--bgMain);
+    color: var(--fcBase);
+}
+
+/* Links */
+a {
+    color: var(--primaryColor);
+}
+
+    a:hover {
+        color: var(--secondaryColor);
+    }
+
+/* Sidebar */
+.sidebar {
+    background-color: var(--bgAside);
+}
+
+/* Tabela com cores personalizadas */
+.table {
+    background-color: var(--bgTable);
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: var(--bgTableSecondary);
+}

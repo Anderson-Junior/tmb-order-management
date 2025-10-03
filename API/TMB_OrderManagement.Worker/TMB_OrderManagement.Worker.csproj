@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-TMB_OrderManagement.Worker-907bbe74-cd16-4bd4-ac66-ef4313d3f849</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Messaging.ServiceBus" Version="7.20.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="9.0.9" />
+    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks" Version="9.0.9" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TMB_OrderManagement.Application\TMB_OrderManagement.Application.csproj" />
+    <ProjectReference Include="..\TMB_OrderManagement.Domain\TMB_OrderManagement.Domain.csproj" />
+    <ProjectReference Include="..\TMB_OrderManagement.Infrastructure\TMB_OrderManagement.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

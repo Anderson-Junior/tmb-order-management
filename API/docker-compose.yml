@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: postgres_local
+    environment:
+      POSTGRES_USER: "postgres"
+      POSTGRES_PASSWORD: "Password123!"
+      POSTGRES_DB: "tmbOrderManagement"
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgresdata:/var/lib/postgresql/data
+    networks:
+      - app-network
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: pgadmin_local
+    environment:
+      PGADMIN_DEFAULT_EMAIL: "admin@admin.com"
+      PGADMIN_DEFAULT_PASSWORD: "Password123!"
+    ports:
+      - "8080:80"
+    networks:
+      - app-network
+
+volumes:
+  postgresdata:
+
+networks:
+  app-network:
+    driver: bridge

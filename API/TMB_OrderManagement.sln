@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TMB_OrderManagement.Domain", "TMB_OrderManagement.Domain\TMB_OrderManagement.Domain.csproj", "{B6B1525E-9E85-416A-B150-035B9BBAF415}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TMB_OrderManagement.Infrastructure", "TMB_OrderManagement.Infrastructure\TMB_OrderManagement.Infrastructure.csproj", "{01D1983F-C70C-43FA-94EA-6BACBCB1B7BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TMB_OrderManagement.Application", "TMB_OrderManagement.Application\TMB_OrderManagement.Application.csproj", "{B5A5F335-A9CB-492E-B3DC-B558BB72BAFD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TMB_OrderManagement.Api", "TMB_OrderManagement.Api\TMB_OrderManagement.Api.csproj", "{415B3463-B85C-4C32-9AFF-C1516D75B6F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TMB_OrderManagement.Worker", "TMB_OrderManagement.Worker\TMB_OrderManagement.Worker.csproj", "{615EB11C-630E-4598-A474-E3FA20976220}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Itens de Solução", "Itens de Solução", "{60CA0214-88C6-8651-7B8B-6C0F6C5892CB}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6B1525E-9E85-416A-B150-035B9BBAF415}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6B1525E-9E85-416A-B150-035B9BBAF415}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6B1525E-9E85-416A-B150-035B9BBAF415}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6B1525E-9E85-416A-B150-035B9BBAF415}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01D1983F-C70C-43FA-94EA-6BACBCB1B7BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01D1983F-C70C-43FA-94EA-6BACBCB1B7BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01D1983F-C70C-43FA-94EA-6BACBCB1B7BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01D1983F-C70C-43FA-94EA-6BACBCB1B7BD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5A5F335-A9CB-492E-B3DC-B558BB72BAFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5A5F335-A9CB-492E-B3DC-B558BB72BAFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5A5F335-A9CB-492E-B3DC-B558BB72BAFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5A5F335-A9CB-492E-B3DC-B558BB72BAFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{415B3463-B85C-4C32-9AFF-C1516D75B6F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{415B3463-B85C-4C32-9AFF-C1516D75B6F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{415B3463-B85C-4C32-9AFF-C1516D75B6F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{415B3463-B85C-4C32-9AFF-C1516D75B6F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{615EB11C-630E-4598-A474-E3FA20976220}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{615EB11C-630E-4598-A474-E3FA20976220}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{615EB11C-630E-4598-A474-E3FA20976220}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{615EB11C-630E-4598-A474-E3FA20976220}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DDFC2EF1-89BE-42C1-ABC6-2BDABF0425F3}
+	EndGlobalSection
+EndGlobal
