@@ -1,8 +1,8 @@
-# OrderManagementAPI – API de Gerenciamento de Pedidos
+# OrderManagement – Sistema de Gerenciamento de Pedidos
 
 ## Descrição
 
-Esta API foi desenvolvida para gerenciar o cadastro e processamento de pedidos. A aplicação utiliza uma arquitetura limpa (**Clean Architecture**) para garantir organização, separação de responsabilidades e facilidade de manutenção. O sistema persiste dados em um banco PostgreSQL, acessível via container Docker, e utiliza Azure Service Bus para processamento assíncrono de pedidos através de um worker em .NET.
+Este sistema foi desenvolvido para gerenciar o cadastro e processamento de pedidos. A aplicação utiliza uma arquitetura limpa (**Clean Architecture**) para garantir organização, separação de responsabilidades e facilidade de manutenção. O sistema persiste dados em um banco PostgreSQL, acessível via container Docker, e utiliza Azure Service Bus para processamento assíncrono de pedidos através de um worker em .NET.
 
 O fluxo do sistema é: quando um pedido é cadastrado, ele é salvo no banco local e enviado para uma fila no Azure Service Bus. Um serviço worker escuta a fila, processa o pedido alterando seu status e grava o histórico de status na base local.
 
